@@ -19,7 +19,7 @@ from raganything import RAGAnything, RAGAnythingConfig
 # STEP 1: SET YOUR API KEY
 # ======================================
 # Option 1: Set it here directly (not recommended for security)
-OPENAI_API_KEY = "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"
+OPENAI_API_KEY = ""
 
 # Option 2: Set it as environment variable (recommended)
 # OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
